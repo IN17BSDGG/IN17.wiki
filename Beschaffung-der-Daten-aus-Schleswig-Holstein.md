@@ -1,0 +1,1 @@
+Auf der Seite [https://www.statistik-nord.de/zahlen-fakten/handel-tourismus-dienstleistungen/tourismus/dokumentenansicht/beherbergung-im-reiseverkehr-in-schleswig-holstein-1/](https://www.statistik-nord.de/zahlen-fakten/handel-tourismus-dienstleistungen/tourismus/dokumentenansicht/beherbergung-im-reiseverkehr-in-schleswig-holstein-1/) die Dateien als XLS(X) herunterladen.
