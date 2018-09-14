@@ -4,4 +4,5 @@
 - Ankünfte; Übernachtungen; Aufenthaltsdauer; Schlafgelegenheitenauslastung nach Wohnsitz der Gäste (60) (Gemeinde; Zeitreihe) 
 - Nach  Kreisfr.Stadt, Landkreis Sortiert. 
 - Alle auswählen und Tabelle erstellen.
+
 Man kann nur einzelne Monate oder ein gesamtes Jahresergebnis ausgeben.
