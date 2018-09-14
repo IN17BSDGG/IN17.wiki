@@ -9,7 +9,13 @@
 - Rest der SQL-Gruppe
 
 ### Web-Entwicklung:
-- Phil, Kilian, Yannik
+- Kilian
+
+### PDF-Dateien auslesen:
+- Phil
+
+### Server bereitstellen:
+- Yannik
 
 
 
