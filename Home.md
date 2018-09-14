@@ -9,4 +9,4 @@
 ### Beschaffung der Daten
 * [Hamburg](Beschaffung-der-Daten-aus-Hamburg)
 * [Mecklenburg Vorpommern](Beschaffung-der-Daten-aus-Mecklenburg-Vorpommern)
-* [Niedersachsen](Beschaffung-der-Daten-für-Niedersachsen)
+* [Niedersachsen](Beschaffung-der-Daten-für-Niedersachsen.)
