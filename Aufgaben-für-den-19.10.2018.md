@@ -8,7 +8,7 @@
 - Constantin 
 
 ### Beschädigte Datensätze von Bremen wiederherstellen:
-- Raphael, Matthias, Asil, Abd
+- Raphael, Matthias, Asil, Abd, Malte
 
 ### Verbindung zur DB herstellen per C#:
 - Kilian
@@ -21,5 +21,7 @@
 
 ### PDFs in CSV umwandeln:
 - Phil
+
+
 
 [Zurück](home)
