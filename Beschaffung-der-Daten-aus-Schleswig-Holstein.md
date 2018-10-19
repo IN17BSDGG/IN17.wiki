@@ -1,3 +1,3 @@
 Auf der Seite [https://www.statistik-nord.de/zahlen-fakten/handel-tourismus-dienstleistungen/tourismus/dokumentenansicht/beherbergung-im-reiseverkehr-in-schleswig-holstein-1/](https://www.statistik-nord.de/zahlen-fakten/handel-tourismus-dienstleistungen/tourismus/dokumentenansicht/beherbergung-im-reiseverkehr-in-schleswig-holstein-1/) die Dateien als XLS(X) herunterladen.
 
-Eine Antwort vom Statistischen Landesamt Nord auf eine Anfrage, ob die Daten auch als einzelne Tabelle zu Verfügung gestellt werden können, steht noch aus.
+Eine Antwort vom Statistischen Landesamt Nord auf eine Anfrage, ob die Daten auch als einzelne Tabelle zu Verfügung gestellt werden können, lautete, dass die Daten nur gegen Bezahlung ausgestellt werden können.
