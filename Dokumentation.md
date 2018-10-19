@@ -16,6 +16,7 @@ Grundgerüst der Weboberfläche erstellt
 MS-SQL Server aufsetzen
 
 Probleme:
+
 Datenbeschaffung:
 * Kein Einheitliches Datenformat (PDF, CSV, XLS)
 * PDF in CSV konvertieren
@@ -26,6 +27,7 @@ Struktur der Daten wird angepasst
 Suchkreterien in Weboberfläche einfügen
 
 Probleme:
+
 Datenbeschaffung:
 * Bei Bremer Daten werden, nicht alle Tabellen angezeigt.
 Struktur der Daten wird angepasst:
