@@ -8,14 +8,18 @@
 - Constantin 
 
 ### Beschädigte Datensätze von Bremen wiederherstellen:
-- Raphael
+- Raphael, Matthias, Asil, Abd
 
-### Web-Entwicklung:
+### Verbindung zur DB herstellen per C#:
 - Kilian
 
-### Server bereitstellen:
+### Server erstellen:
 - Yannik
 
+### Grundgerüst der Website erstellen:
+- Leon
 
+### PDFs in CSV umwandeln:
+- Phil
 
 [Zurück](home)
