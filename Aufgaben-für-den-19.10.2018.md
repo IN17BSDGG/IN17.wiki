@@ -13,7 +13,7 @@
 ### Verbindung zur DB herstellen per C#:
 - Kilian
 
-### Server erstellen:
+### Server erstellen; Portfreigabe für Server (Nachfrage bei Herrn van Kempen):
 - Yannik
 
 ### Grundgerüst der Website erstellen:
@@ -21,6 +21,9 @@
 
 ### PDFs in CSV umwandeln:
 - Phil
+
+### Struktur der Datenbanken vergleichen / Vorplanen der Datenbank:
+- Raphael, Matthias, Asil, Abd, Malte, Anthony
 
 
 
