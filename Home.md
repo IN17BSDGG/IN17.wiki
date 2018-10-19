@@ -5,6 +5,7 @@
 
 ### Ausgabenübersicht
 * [14.09.2018](Aufgaben-f%C3%BCr-den-14.09.2018) 
+* [19.10.2018](Aufgaben-f%C3%BCr-den-19.10.2018) 
 
 ### Beschaffung der Daten
 * [Bremen](Beschaffung-der-Daten-für-Bremen.)
