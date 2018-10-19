@@ -2,14 +2,38 @@
 
 ## Inhaltsverzeichnis
 * [Projektaufgabe](#Projektaufgabe)
-* [Platzhalter 2](#platzhalter-2)
-* [Platzhalter 3](#platzhalter-3)
+* [14.09.2018](#14.09.2018)
+* [19.10.2018](#p19.10.2018)
 
 ### Projektaufgabe
 Es soll eine Datenbank erstellt werden, wo die Statistiken des Tourismus der Bundesländer Bremen, Mecklenburg-Vorpommern, Hamburg, Niedersachsen und Schleswig-Holstein enthalten sind. In der Datenbank sollen die Tourismusdaten bis auf die Landkreisebene angegeben werden. Folgende Angaben müssen vorhanden sein: Anzahl der Personen, Anzahl der Übernachtungen An- Abreise der Personen. Diese Datenbank soll von einem Web-Client aus abgerufen werden können, darin sollen folgende Abfragen getätigt werden: Gesamtdurchschnitt von Übernachtungen in einem bestimmten Zeitraum, Durchschnitt der Aufenthaltsdauer, Gesamtsummen über einen Zeitraum eines Bundeslandes oder mehrerer Bundesländer.
 
-### Platzhalter 2
-Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum.
+### 14.09.2018
+Arbeitsgruppen erstellt
+Einführung in GitHub
+Datenbeschaffung begonnen
+Grundgerüst der Weboberfläche erstellt
+MS-SQL Server aufsetzen
 
-### Platzhalter 3
-Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum.
+Probleme:
+Datenbeschaffung:
+* Kein Einheitliches Datenformat (PDF, CSV, XLS)
+* PDF in CSV konvertieren
+
+### 19.10.2018
+Datenbeschaffung abgeschlossen
+Struktur der Daten wird angepasst
+Suchkreterien in Weboberfläche einfügen
+
+Probleme:
+Datenbeschaffung:
+* Bei Bremer Daten werden, nicht alle Tabellen angezeigt.
+Struktur der Daten wird angepasst:
+* Zuordnung der Daten ist unterschiedlich (Monate zu Jahr; Jahr zu Monat)
+Server:
+* Ports für MS-SQL sind nicht freigegeben.
+Einlesen der Daten:
+* Port blockiert (Herr van Kempen kontaktiert)
+* Test auf MS-SQL Server der Schule (Kein Zugriff)
+
+
