@@ -22,7 +22,7 @@
 ### PDFs in CSV umwandeln:
 - Phil
 
-### Struktur der Datenbanken vergleichen / Vorplanen der Datenbank:
+### Struktur der Dateien vergleichen / Vorplanen der Datenbank:
 - Raphael, Matthias, Asil, Abd, Malte, Anthony
 
 
