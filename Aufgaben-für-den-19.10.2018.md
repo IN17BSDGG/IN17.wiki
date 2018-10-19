@@ -4,7 +4,7 @@
 - Max
 - Leif
 
-### Daten der Bundesländer in CSV beschaffen oder umformatieren: 
+### Daten der HH auslesen und parsen: 
 - Constantin 
 
 ### Beschädigte Datensätze von Bremen wiederherstellen:
