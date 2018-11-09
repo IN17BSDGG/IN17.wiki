@@ -47,5 +47,6 @@ Designen der Weboberfläche
 Probleme:
 
 Datenbeschaffung:
-* CSV-Dateien werden unstrukturiert in Github ausgegeben, der Kontext ist aber korrekt
+* CSV-Dateien werden unstrukturiert in Github ausgegeben, der Kontext ist aber korrekt.
+* Die Datenbank von Bremen ist komplett blank, keine Zuweisung zu Datensätzen möglich da Vorlage fehlt (Anruf im Amt wurde getätigt)
 
