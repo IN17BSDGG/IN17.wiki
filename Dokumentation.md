@@ -24,7 +24,7 @@ Datenbeschaffung:
 ### 19.10.2018
 Datenbeschaffung abgeschlossen
 Struktur der Daten wird angepasst
-Suchkreterien in Weboberfläche einfügen
+Suchkriterien in Weboberfläche einfügen
 
 Probleme:
 
@@ -37,5 +37,13 @@ Server:
 Einlesen der Daten:
 * Port blockiert (Herr van Kempen kontaktiert)
 * Test auf MS-SQL Server der Schule (Kein Zugriff)
+
+### 09.11.2018
+*Nachbereitung der Daten
+*Datenbankstruktur erstellt
+*Designen der Weboberfläche
+
+Probleme:
+*CSV-Dateien werden unstrukturiert in Github ausgegeben, der Kontext ist aber korrekt
 
 
