@@ -45,6 +45,6 @@ Datenbankstruktur erstellt
 Designen der Weboberfläche
 
 Probleme:
-*CSV-Dateien werden unstrukturiert in Github ausgegeben, der Kontext ist aber korrekt
-
+Datenbeschaffung:
+* CSV-Dateien werden unstrukturiert in Github ausgegeben, der Kontext ist aber korrekt
 
