@@ -21,4 +21,4 @@
 * [Schleswig-Holstein](Beschaffung-der-Daten-aus-Schleswig-Holstein)
 
 ### Sonstiges
-* [Daten] (Datenverweisungen)
+* [Daten](Datenverweisungen)
