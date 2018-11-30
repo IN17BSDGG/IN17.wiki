@@ -5,6 +5,7 @@
 * [14-09-2018](#14-09-2018)
 * [19-10-2018](#19-10-2018)
 * [09-11-2018](#09-11-2018)
+* [30-11-2018](#30-11-2018)
 
 ### Projektaufgabe
 Es soll eine Datenbank erstellt werden, wo die Statistiken des Tourismus der Bundesländer Bremen, Mecklenburg-Vorpommern, Hamburg, Niedersachsen und Schleswig-Holstein enthalten sind. In der Datenbank sollen die Tourismusdaten bis auf die Landkreisebene angegeben werden. Folgende Angaben müssen vorhanden sein: Anzahl der Personen, Anzahl der Übernachtungen An- Abreise der Personen. Diese Datenbank soll von einem Web-Client aus abgerufen werden können, darin sollen folgende Abfragen getätigt werden: Gesamtdurchschnitt von Übernachtungen in einem bestimmten Zeitraum, Durchschnitt der Aufenthaltsdauer, Gesamtsummen über einen Zeitraum eines Bundeslandes oder mehrerer Bundesländer.
@@ -49,4 +50,6 @@ Probleme:
 Datenbeschaffung:
 * CSV-Dateien werden unstrukturiert in Github ausgegeben, der Kontext ist aber korrekt.
 * Die Datenbank von Bremen ist komplett blank, keine Zuweisung zu Datensätzen möglich da Vorlage fehlt (Anruf im Amt wurde getätigt)
+
+### 30-11-2018
 
