@@ -5,13 +5,13 @@
 - Leif
 
 ### Datensätze zusammenführen und gegebenenfalls anpassen:
-- Raphael, Matthias, Asil
+- Raphael, Matthias, Asil, Malte, Anthony
 
 ### SQL-Statement für die Datenbank setzen:
 - Kilian
 
 ### Grundgerüst der Website erstellen und designen:
-- Leon, Phil
+- Leon, Phil, 
 
 ### PDFs in .CSV-Dateien umwandeln:
 -abgebrochen
