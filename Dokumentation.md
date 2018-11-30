@@ -52,4 +52,12 @@ Datenbeschaffung:
 * Die Datenbank von Bremen ist komplett blank, keine Zuweisung zu Datensätzen möglich da Vorlage fehlt (Anruf im Amt wurde getätigt)
 
 ### 30-11-2018
+Programme zur Datenanalyse verglichen welches für unsere zwecke am besten geeignet ist und nichts kostet
+Parsen der Datentabelle von Bremen zur Mastervorlage
+Codierung der Übertragung von Datensätzen in die Datenbank in C#, da für SSIS keine Rechte auf dem Server sind
+Design der Weboberfläche
 
+Probleme:
+
+Datenbeschaffung:
+* Da auf dem SQL-Server keine Rechte vergeben sind wird die Übertragung in C# geschrieben.
