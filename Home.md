@@ -12,6 +12,7 @@
 * [19.10.2018](Aufgaben-f%C3%BCr-den-19.10.2018)
 * [09.11.2018](Aufgaben-f%C3%BCr-den-09.11.2018)
 * [30.11.2018](Aufgaben-f%C3%BCr-den-30.11.2018)  
+* [21.12.2018](Aufgaben-f%C3%BCr-den-21.12.2018)  
 
 ### Beschaffung der Daten
 * [Bremen](Beschaffung-der-Daten-für-Bremen.)
