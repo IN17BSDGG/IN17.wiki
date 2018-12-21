@@ -18,7 +18,8 @@ UPDATE LANDKREISE
 set GEN = REPLACE(GEN,'Ã¤','ä')
 
 Dieser Befehl muss jeweils für die anderen Umlaute wiederholt werden.
-Für ß gilt ein Sonderfall: das Zeichen "Ã" kann nicht so leicht ersetzt werden. Also müssen alle Daten mit ß ausgegeben und manuell überarbeitet werden. Da es sich nur um etwa 10 Stück handelt, ist der Arbeitsaufwand vertretbar.
+Für ß gilt ein Sonderfall: das Zeichen "Ã" kann nicht so leicht ersetzt werden.
+Nachdem der Befehl durchgelaufen ist, müssen alle Daten mit ß ausgegeben und manuell überarbeitet werden. Da es sich nur um etwa 10 Stück handelt, ist der Arbeitsaufwand vertretbar.
 
 SELECT *
 FROM LANDKREISE
