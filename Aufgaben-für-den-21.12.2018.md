@@ -1,6 +1,8 @@
 ## Aufgaben für den 21.12.2018
 ### Organisation
-- xxx
+- Lukas
+- Max
+- Leif
 
 
 ### xxx
