@@ -6,7 +6,7 @@
 
 ### Dokumentation
 * [Doku](Dokumentation)
-* [Business Intelligence für VS17](Dokumentation) 
+* [Business Intelligence für VS17](https://github.com/IN17BSDGG/IN17/wiki/Business-Intelligence-f%C3%BCr-VS17) 
 * [MS SQL 2017 Serverdaten](https://github.com/IN17BSDGG/IN17/wiki/Verbindungsdaten-MS-SQL-Server-2017)
 
 ### Aufgabenübersicht
