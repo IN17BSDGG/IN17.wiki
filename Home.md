@@ -5,7 +5,8 @@
 * [Deine Aufgaben](https://github.com/issues/assigned)
 
 ### Dokumentation
-* [Doku](Dokumentation) 
+* [Doku](Dokumentation)
+* [Business Intelligence für VS17](Dokumentation) 
 
 ### Aufgabenübersicht
 * [14.09.2018](Aufgaben-f%C3%BCr-den-14.09.2018) 
