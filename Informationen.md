@@ -11,10 +11,10 @@
 3. Windows-Authentifizierung auswählen
 4. Auf Verbinden klicken
 
+[Sql-Login Screenshot](https://www.dropbox.com/s/60s2q8qfr2nmtmi/sql-anmeldung.PNG?dl=0)
 
 ***
 
-[Sql-Login Screenshot](https://www.dropbox.com/s/60s2q8qfr2nmtmi/sql-anmeldung.PNG?dl=0)
 
 * ## Client Anwendung
 1. In Leons Homeverzeichnis
