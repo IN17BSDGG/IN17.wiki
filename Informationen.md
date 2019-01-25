@@ -14,6 +14,8 @@
 
 ***
 
+![](https://www.dropbox.com/s/60s2q8qfr2nmtmi/sql-anmeldung.PNG?dl=0)
+
 * ## Client Anwendung
 1. In Leons Homeverzeichnis
 2. LF6
