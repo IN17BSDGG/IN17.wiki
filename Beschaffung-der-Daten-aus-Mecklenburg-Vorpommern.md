@@ -9,3 +9,5 @@ Auf Nachfrage beim Statistik Amt von MV konnte mir nicht mit anderen Quellen fü
 Die Daten des Statistischen Bundesamtes sind nicht vollständig und können nicht benutzt werden.
 
 Alle Daten sind nun online.
+
+Wenn die XLS-Datei heruntergeladen ist muss diese geöffnet werden. Dann muss die Tabelle 2.4 ausgewählt werden und das Dokument als csv abgespeichert werden.
