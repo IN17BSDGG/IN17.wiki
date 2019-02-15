@@ -8,3 +8,4 @@
 Man kann nur einzelne Monate oder ein gesamtes Jahresergebnis ausgeben.
 
 Um die .xml Datei zu einer .csv Datei umzuwandeln gehe oben links auf Datei -> Speichern unter. -> und wählt das .csv Format und den Speicherort aus.
+efefefefe
