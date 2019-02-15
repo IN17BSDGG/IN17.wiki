@@ -7,4 +7,4 @@
 
 Man kann nur einzelne Monate oder ein gesamtes Jahresergebnis ausgeben.
 
-Um die .xlm Datei zu einer .css Datei umzuwandeln gehe oben links auf Datei -> Speichern unter. -> und wählt das .css Format und den Speicherort aus.
+Um die .xml Datei zu einer .csv Datei umzuwandeln gehe oben links auf Datei -> Speichern unter. -> und wählt das .csv Format und den Speicherort aus.
