@@ -13,6 +13,10 @@
 - Als Dateityp ".CSV" wählen
 - Bei der Warnung "Dateiformat bestätigen" auf "CSV-Format benutzen" wählen
 - Bei der Meldung "Textdatei exportieren" alle Einstellungen so lassen und mit "OK" bestätigen
+- Öffne die Datei mit Notepad++
+- Klicke oben auf "Encoding"
+- Wähle "Convert to UTF-8"
+- Speichere die Datei
 - Diese Schritte für alle Monate wiederholen
 FERTIG
 
