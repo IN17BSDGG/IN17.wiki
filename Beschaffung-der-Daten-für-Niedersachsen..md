@@ -6,3 +6,5 @@
 - Alle auswählen und Tabelle erstellen.
 
 Man kann nur einzelne Monate oder ein gesamtes Jahresergebnis ausgeben.
+
+Um die .xlm Datei zu einer .css Datei umzuwandeln gehe oben links auf Datei -> Speichern unter. -> und wählt das .css Format und den Speicherort aus.
