@@ -12,3 +12,25 @@ Malte & Raphael: In den SSAS-Tools wurden Dimensionen für die Zeit und den Raum
 In die DB-Tabelle Landkreise wurde der Fremdschlüssel rs_bundesland eingefügt.
 
 Anthony: Bei dem erstellen der Dimensionen für Zeit mitgemacht und Knime analytics angeschaut und getestet, könnte man verwenden sollte es mit PowerBi nicht funktionieren.
+
+Phil: Den Parser für Mecklenburg-Vorpommern bearbeitet.
+
+Yannik: Diagramme dynamisch erstellt. Probleme bei den fehlenden Datensätzen. 
+
+Kilian: Daten aus der fertigen CSV in die Datenbank geschrieben und in die Websitestruktur eingearbeitet. 
+
+Leon: 
+
+Lukas & Abed: SQL - Statements erstellt und Dokumentiert.
+
+Constantin: Schleswig-Holstein Parser fertiggestellt!
+Ist in der Lage, die Daten aus den Excel-Dateien auszulesen wenn folgendes Muster besteht:
+Überordner <wird im Programm gewählt>
+-Ordner für alle Monate aus 2009
+--Daten_von_Januar_0901.xlsx
+--...0902.xlsx
+--...
+-Ordner für alle Monate aus 2010
+-...
+
+Der Parser ist relativ hardcoded! Bitte also nur nach diesem Muster "füttern"!
