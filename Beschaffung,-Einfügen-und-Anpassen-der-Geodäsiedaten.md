@@ -29,12 +29,12 @@ Nun müssen die Daten in die richtigen Tabellen eingefügt werden.
 Einmal die Landkreise (gebraucht werden nur RS, GEN und SHAPES):
 
 INSERT INTO [IN17].[dbo].[LANDKREISE](rs,name,shape)
-SELECT RS,GEN,SHAPES FROM [IN17].[IT\vanderwoudec].[LANDKREISE]
+SELECT RS,GEN,SHAPES FROM [IN17].[IT\<USERNAME>].[LANDKREISE]
 
 Hierbei ist rs der PK.
 Und für die Bundesländer:
 
 INSERT INTO [IN17].[dbo].[BUNDESLAENDER](rs,name,shape)
-SELECT RS,GEN,SHAPES FROM [IN17].[IT\vanderwoudec].[BUNDESLAENDER]
+SELECT RS,GEN,SHAPES FROM [IN17].[IT\<USERNAME>].[BUNDESLAENDER]
 
 Fertig!
