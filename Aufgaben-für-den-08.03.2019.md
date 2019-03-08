@@ -23,6 +23,10 @@ Kilian: Daten aus der fertigen CSV in die Datenbank geschrieben und in die Websi
 Leon: 
 
 Lukas & Abed: SQL - Statements erstellt und Dokumentiert.
+- Min Ankünfte/Übernachtungen für individuelles Jahr
+- Max Ankünfte/Übernachtungen für individuelles Jahr
+- Select aller Landkreise + Übernachtungen/Ankünfte/Zeitpunkt
+- Select aller Bundesländer + Übernachtungen/Ankünfte/Zeitpunkt
 
 Constantin: Schleswig-Holstein Parser fertiggestellt!
 Ist in der Lage, die Daten aus den Excel-Dateien auszulesen wenn folgendes Muster besteht:
