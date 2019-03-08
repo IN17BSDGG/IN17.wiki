@@ -22,7 +22,7 @@ Kilian: Daten aus der fertigen CSV in die Datenbank geschrieben und in die Websi
 
 Leon: 
 
-Lukas & Abed: SQL - Statements erstellt und Dokumentiert.
+Lukas & Abed: SQL - Statements erstellt und in Issue "Select-Statements erstellen" dokumentiert.
 - Min Ankünfte/Übernachtungen für individuelles Jahr
 - Max Ankünfte/Übernachtungen für individuelles Jahr
 - Select aller Landkreise + Übernachtungen/Ankünfte/Zeitpunkt
