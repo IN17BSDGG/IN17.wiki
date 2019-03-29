@@ -14,5 +14,8 @@ Kilian: Überprüfen der WebApp, beheben von außergewöhnlichen Features, Vorbe
 
 Malte: 2 Dimensionen erstellt, Cube erstellt und daten neu zugeordnet. Berechnung werden geschrueben (SQL befehle werden zum Teil genutzt)
 
-Anthony: Unterstützt beim bearbeiten der SELECT-Statements.
+Anthony, Lukas & Abdulraahem: Unterstützen beim bearbeiten der SELECT-Statements.
+
+ 
+
 
