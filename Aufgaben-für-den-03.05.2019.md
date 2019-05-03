@@ -19,7 +19,7 @@ Abed:Mit SQL statements beschäftigt
 
 Malte: Abfragen auf den Cube formatiert und MDX gelernt
 
-Max: 
+Max: Alle Paser zusammengefasst und und arbeit am backand der website
 
 Constantin: Parser für Mecklenburg-Vorpommern geschrieben
 
