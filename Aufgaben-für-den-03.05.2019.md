@@ -13,3 +13,11 @@ Anthony: Raphael unterstüzt, PowerBi anleitung angefangen zu lesen
 
 Phil: Parser Mecklenburg-Vorpommern fertig. 
 
+Abed:
+
+Malte:
+
+Max:
+
+Constantin: 
+
