@@ -7,17 +7,11 @@ Kilian: An der Website gearbeitet, Cubes mit PHP auslesen recherchiert
 Jan: 
 
 Raphael: 
-
-Anthony: 
-
+ 
 Phil: 
 
-Abed: 
+Malte & Anthony: MDX - Abfragen auf den Cube geschrieben.
 
-Malte: 
+Constantin: Korrektur und Prüfung von Tourismusdaten
 
-Max: 
-
-Constantin: 
-
-Lukas: 
+Abed & Lukas: Cubes, SQL -Statment
