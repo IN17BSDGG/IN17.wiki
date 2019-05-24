@@ -10,7 +10,7 @@ Phil: Webseite: Mapanzeige
 
 Malte & Anthony: Shapes in Cube und in Power BI
 
-Max & Yannik: Fertigstellung der Webclients ( übersicht für alle Bundesländer alle Städte und Dörfer. Visualisierung, Bugfixen, Datetime auswahl. Events für die Sidebar. 
+Max & Yannik: Fertigstellung des Webclients ( Übersicht für alle Bundesländer alle Städte und Dörfer. Visualisierung, Bugfixes, Datetime auswahl. OnEvents für die Sidebar welcher automatisch Live die Daten ausließt und Visualisiert. 
 
 Constantin: Assistiert bei der Darstellung von den Geodesiedaten auf der Karte für Mecklenburg-Vorpommern aktualisiert. 
 
