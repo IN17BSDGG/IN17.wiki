@@ -1,4 +1,8 @@
-Kilian:Die Geodesiedaten aus Datenbank ausgelesen
+Organisation
+Lukas Max Leif Jan
+-------------------------------------------------------
+
+Kilian: Die Geodesiedaten aus Datenbank ausgelesen
 
 Raphael: Shapes in Cube und in Power BI
 
