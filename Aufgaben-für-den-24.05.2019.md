@@ -1,21 +1,13 @@
+Kilian:Die Geodesiedaten aus Datenbank ausgelesen
 
-
-Kilian:
-
-Jan:
-
-Raphael:
-
-Anthony:
+Raphael: Shapes in Cube und in Power BI
 
 Phil: Webseite: Mapanzeige
 
-Abed:
+Malte & Anthony: Shapes in Cube und in Power BI
 
-Malte:
+Max & Yannik: Fertigstellung der Webclients ( übersicht für alle Bundesländer alle Städte und Dörfer. Visualisierung, Bugfixen, Datetime auswahl. Events für die Sidebar. 
 
-Max:
+Constantin: Assistiert bei der Darstellung von den Geodesiedaten auf der Karte für Mecklenburg-Vorpommern aktualisiert. 
 
-Constantin:
-
-Lukas:
+Abed & Lukas: Organisation der Aufgaben, SQL
