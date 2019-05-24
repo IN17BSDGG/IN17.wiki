@@ -1,6 +1,6 @@
 Kilian: Geodesidaten aus datenbank gelesen
 
-Raphael: 
+Raphael: Shapes in Cube und in Power BI
 
 Phil: Webseite: Mapanzeige
 
