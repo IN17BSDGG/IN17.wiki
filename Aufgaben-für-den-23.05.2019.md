@@ -1,19 +1,13 @@
-Kilian:
-
-Jan:
+Kilian: Geodesidaten aus datenbank gelesen
 
 Raphael: 
 
-Anthony:
-
 Phil: Webseite: Mapanzeige
 
-Abed:
+Anthony & Malte: MDX - Abfragen Cube
 
-Malte:
+Max & Constantin: Assistiert bei der Darstellung von den Geodesidaten auf der Karte
 
-Max:
+Lukas & Abed:Cube, SQL-Statement
 
-Constantin:
-
-Lukas:
+Yannik
