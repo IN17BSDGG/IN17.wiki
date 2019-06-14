@@ -8,7 +8,7 @@ Raphael: Shapes in Cube und in Power BI
 
 Phil: Webseite: Mapanzeige
 
-Malte & Anthony: Shapes in Cube und in Power BI
+Malte: Shapes in Cube und in Power BI
 
 Max & Yannik: Fertigstellung des Webclients ( Übersicht für alle Bundesländer alle Städte und Dörfer. Visualisierung, Bugfixes, Datetime auswahl. OnEvents für die Sidebar welcher automatisch Live die Daten ausließt und Visualisiert. 
 
